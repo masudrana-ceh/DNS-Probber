@@ -14,8 +14,7 @@
 
 **DNSProbe** is a powerful DNS reconnaissance tool designed for security professionals, penetration testers, and network administrators. It provides comprehensive DNS enumeration capabilities to identify all DNS records associated with a domain.
 
-**Built By:** MRx1 (Masud Rana)  
-**Powered by:** The PenTrix
+**Built By:** MRx1 (Masud Rana)
 
 ---
 
@@ -159,3 +158,4 @@ Security Researcher & Developer
 ---
 
 **Last Updated:** February 2026
+# DNS-Probber
